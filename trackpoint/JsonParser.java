@@ -11,9 +11,9 @@ import java.util.List;
  * dataset: a top-level array of records, where each record is itself an array
  * of 10 quoted scalars followed by a radar array of [int, int] pairs.
  *
- * Why hand-written: the lab forbids no external dependencies in spirit (and
- * Lab 2 followed that pattern), and a full JSON library is overkill when the
- * grammar we have to accept is this narrow.
+ * Why hand-written: the lab is best done without external dependencies (Lab 2
+ * followed that same pattern), and a full JSON library would be overkill when
+ * the grammar we have to accept is this narrow.
  *
  * The parser is a single-pass recursive-descent walker. It never copies the
  * entire input, just keeps an index into the char[] buffer. Time complexity
